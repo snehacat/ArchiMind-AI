@@ -1,6 +1,9 @@
 import axios from 'axios'
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/api'
+// Support runtime environment variables (for Docker) and build-time (for local dev)
+const API_BASE_URL = (window.ENV && window.ENV.VITE_API_URL) || 
+                     import.meta.env.VITE_API_URL || 
+                     'http://localhost:8000/api'
 
 const api = axios.create({
   baseURL: API_BASE_URL,
