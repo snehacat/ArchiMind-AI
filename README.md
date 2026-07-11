@@ -2,9 +2,15 @@
 
 Transform your software project ideas into comprehensive, production-ready blueprints in seconds using IBM watsonx.ai.
 
-![Status](https://img.shields.io/badge/Status-Production%20Ready-green)
+![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![AI](https://img.shields.io/badge/AI-IBM%20watsonx.ai-blue)
+
+## 🌐 **Live Demo**
+
+- **Frontend:** https://archi-mind-ai-chi.vercel.app
+- **Backend API:** https://archimind-backend.onrender.com
+- **GitHub:** https://github.com/snehacat/ArchiMind-AI
 
 ---
 
