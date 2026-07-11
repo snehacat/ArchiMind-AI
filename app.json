@@ -1,0 +1,98 @@
+{
+  "name": "ArchiMind AI",
+  "description": "AI-Powered Software Blueprint Generator using IBM watsonx.ai - Transform ideas into comprehensive technical specifications in 15-25 seconds",
+  "version": "1.0.0",
+  "keywords": [
+    "ai",
+    "ibm-watsonx",
+    "software-architecture",
+    "blueprint-generator",
+    "llama",
+    "fastapi",
+    "react",
+    "agentic-ai"
+  ],
+  "repository": "https://github.com/snehacat/ArchiMind-AI",
+  "logo": "https://raw.githubusercontent.com/snehacat/ArchiMind-AI/main/images/logo.png",
+  "success_url": "/",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "free"
+    }
+  },
+  "image": "heroku/python",
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    },
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "env": {
+    "IBM_API_KEY": {
+      "description": "IBM Cloud API Key for watsonx.ai access",
+      "required": true
+    },
+    "IBM_PROJECT_ID": {
+      "description": "IBM watsonx.ai Project ID",
+      "required": true
+    },
+    "IBM_URL": {
+      "description": "IBM watsonx.ai Region URL",
+      "value": "https://au-syd.ml.cloud.ibm.com",
+      "required": true
+    },
+    "IBM_MODEL_ID": {
+      "description": "AI Model to use",
+      "value": "meta-llama/llama-3-3-70b-instruct",
+      "required": true
+    }
+  },
+  "addons": [],
+  "stack": "heroku-22",
+  "website": "https://github.com/snehacat/ArchiMind-AI",
+  "scripts": {
+    "postdeploy": "echo 'ArchiMind AI deployed successfully!'"
+  },
+  "environments": {
+    "test": {},
+    "staging": {},
+    "production": {}
+  },
+  "categories": [
+    "ai",
+    "productivity",
+    "developer-tools"
+  ],
+  "author": "ArchiMind AI Team",
+  "license": "MIT",
+  "features": [
+    "AI-powered blueprint generation",
+    "IBM watsonx.ai integration",
+    "Real-time progress tracking",
+    "Iterative enhancement system",
+    "Multi-format export",
+    "30+ comprehensive sections"
+  ],
+  "tech_stack": {
+    "frontend": "React 18 + Vite + React Router + Tailwind CSS",
+    "backend": "Python 3.11 + FastAPI + Uvicorn",
+    "ai_platform": "IBM watsonx.ai",
+    "ai_model": "Meta Llama 3.3 70B Instruct",
+    "deployment": "Docker + IBM Code Engine"
+  },
+  "metrics": {
+    "generation_time": "15-25 seconds",
+    "success_rate": "85-90%",
+    "blueprint_sections": "30+",
+    "token_limit": 3000,
+    "temperature": 0.1
+  },
+  "urls": {
+    "github": "https://github.com/snehacat/ArchiMind-AI",
+    "documentation": "https://github.com/snehacat/ArchiMind-AI#readme",
+    "demo": "Coming soon"
+  }
+}
